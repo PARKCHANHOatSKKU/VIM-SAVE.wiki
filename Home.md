@@ -1,5 +1,5 @@
 Welcome to the VIM-SAVE wiki!
-#problem
+#Issues
 
 1. 임베디드 보드에서의 ycm 실행 문제  (메모리가 부족한 경우, 컴파일 에러가 발생할 수 있다.)
 
